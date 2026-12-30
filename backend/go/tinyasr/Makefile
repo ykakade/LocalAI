@@ -5,7 +5,7 @@
 # here, and only ends up in this backend's own image, next to its licence and
 # source (see package.sh and README.md).
 
-TINYASR_VERSION?=39021c5372df3d311c9968583c60331e03ab097b
+TINYASR_VERSION?=c2e03f26442ab2e4b9e14c3919a85eede2f86d84
 TINYASR_REPO?=https://github.com/dkaraush/tinyasr
 
 GOCMD?=go
